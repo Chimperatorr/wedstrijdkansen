@@ -132,7 +132,7 @@ NAMES.update({
   "Sheffield Utd": "Sheffield United", "Stoke": "Stoke City", "Swansea": "Swansea City",
   "Alaves": "Alavés", "Ath Bilbao": "Athletic Bilbao", "Atl. Madrid": "Atlético Madrid", "Malaga": "Málaga",
   "Bayern Munich": "Bayern München", "Dortmund": "Borussia Dortmund", "Stuttgart": "VfB Stuttgart", "Mainz": "Mainz 05", "PSG": "Paris SG",
-  "Nijmegen": "NEC", "AZ Alkmaar": "AZ", "Academico Viseu": "Académico Viseu", "Maritimo": "Marítimo",
+  "Nijmegen": "NEC", "AZ Alkmaar": "AZ", "Hertha Berlin": "Hertha BSC", "Academico Viseu": "Académico Viseu", "Maritimo": "Marítimo",
 })
 
 def nm(s):
