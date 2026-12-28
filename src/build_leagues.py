@@ -186,6 +186,9 @@ def openliga_load(path):
             fx.append([date, h, a, time])
     return played, fx
 
+# afgebroken duels die bronnen (BetExplorer) toch met een tussenstand tonen: geen uitslag, wel meetellen zodra ze op een nieuwe datum zijn uitgespeeld
+ABANDONED = {("2026-12-19", "Basel", "FC Zürich")}   # 1-0 na 15 min. afgebroken (regen); wordt in 2027 vanaf 1-0 hervat
+
 def fc_load(path):
     played, fx = [], []
     for line in open(path, encoding="utf-8"):
@@ -194,6 +197,7 @@ def fc_load(path):
         d, h, mid, a = p
         h, a = nm(h), nm(a)
         m = re.match(r"^(\d+)\s*-\s*(\d+)$", mid)
+        if (d, h, a) in ABANDONED: continue
         if m: played.append([d, h, a, int(m.group(1)), int(m.group(2))])
         else: fx.append([d, h, a, "" if mid in ("01:00", "", "-") else mid])
     return played, fx
